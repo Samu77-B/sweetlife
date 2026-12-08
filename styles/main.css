@@ -133,12 +133,10 @@ a:hover {
 }
 
 .site-nav__logo {
-  width: 86px;
-  height: 86px;
-  border-radius: 50%;
+  width: auto;
+  height: 52px;
   object-fit: contain;
-  background: var(--color-white);
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  display: block;
 }
 
 .site-nav__links {
@@ -332,8 +330,7 @@ body.site-nav-open {
   }
 
   .site-nav__logo {
-    width: 65px;
-    height: 65px;
+    height: 40px;
   }
 
   .hero__actions {
@@ -996,12 +993,10 @@ body.site-nav-open {
 }
 
 .site-footer__logo {
-  width: 90px;
-  height: 90px;
-  border-radius: 50%;
+  width: auto;
+  height: 56px;
   object-fit: contain;
-  background: var(--color-white);
-  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.2);
+  display: block;
 }
 
 .site-footer__heading--brand {
