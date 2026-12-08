@@ -45,6 +45,12 @@
     if (!e.matches) close();
   });
 
+  function onScroll() {
+    nav.classList.toggle("site-nav--solid", window.scrollY > 24);
+  }
+  onScroll();
+  window.addEventListener("scroll", onScroll, { passive: true });
+
   var footerYear = document.getElementById("footer-year");
   if (footerYear) {
     footerYear.textContent = String(new Date().getFullYear());
