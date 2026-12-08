@@ -88,7 +88,7 @@ a:hover {
   border: 0;
 }
 
-/* —— Nav (light bar, DE-style) —— */
+/* —— Nav (solid dark bar) —— */
 .site-header {
   position: relative;
 }
@@ -102,7 +102,8 @@ a:hover {
   box-sizing: border-box;
   padding-top: var(--nav-pad-top);
   height: var(--nav-offset);
-  background: transparent;
+  background: #0f0f0f;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .site-nav__inner {
@@ -160,7 +161,6 @@ a:hover {
   min-height: 44px;
   padding: 0.2rem 0;
   color: rgba(255, 255, 255, 0.95);
-  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
 }
 
 .site-nav__links a:hover {
@@ -201,15 +201,15 @@ a:hover {
   margin-left: auto;
   padding: 0;
   border: none;
-  border-radius: 10px;
-  background: rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  background: #1c1c1c;
   cursor: pointer;
   color: var(--color-white);
   transition: background 0.2s;
 }
 
 .site-nav__toggle:hover {
-  background: rgba(255, 255, 255, 0.2);
+  background: #2a2a2a;
 }
 
 .site-nav__toggle-bars {
@@ -280,7 +280,7 @@ body.site-nav-open {
     max-height: calc(100dvh - var(--nav-offset));
     overflow-y: auto;
     -webkit-overflow-scrolling: touch;
-    background: rgba(31, 28, 25, 0.97);
+    background: #0f0f0f;
     font-size: 1.05rem;
     visibility: hidden;
     opacity: 0;
